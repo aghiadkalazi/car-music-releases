@@ -1,0 +1,9 @@
+{
+  "versionCode": 27,
+  "versionName": "0.1.27",
+  "apk": "car-music.apk",
+  "sha256": "ead30d1a96a6a76659eb452760efda515d493b77bb704998a8ceab526d5b7616",
+  "commit": "8ac62f0853ae8a4a79d69e26b355139f2b8d6a4c",
+  "notes": "Fixed: the app could close by itself when you started making lyrics.\nIf the app ever closes by itself, it now shows a report the next time you open it, with a button to copy it.\nNew look: colorful icons, song badges and a bigger player.\nDisco lights: neon light around the screen edge that moves with the music. Turn it on or off with the ✨ button at the top.\n",
+  "donateUrl": null
+}
